@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arc Blaster</title>
+  <meta name="theme-color" content="#08111f">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="game-shell">
+    <header class="hud">
+      <div class="hud-panel">
+        <span class="hud-label">HP</span>
+        <div class="hp-bar">
+          <div id="hpFill" class="hp-fill"></div>
+        </div>
+        <span id="hpText" class="hud-value">100 / 100</span>
+      </div>
+      <div class="hud-panel">
+        <span class="hud-label">Score</span>
+        <span id="scoreValue" class="hud-value">0</span>
+      </div>
+      <div class="hud-panel">
+        <span class="hud-label">Multiplier</span>
+        <span id="multiplierValue" class="hud-value">x1</span>
+      </div>
+      <div class="hud-panel">
+        <span class="hud-label">Level</span>
+        <span id="levelValue" class="hud-value">1</span>
+      </div>
+    </header>
+
+    <main class="stage-wrap">
+      <canvas id="gameCanvas" width="960" height="600" aria-label="2D shooting game"></canvas>
+
+      <section id="overlay" class="overlay visible">
+        <div class="screen-card">
+          <p id="screenEyebrow" class="screen-eyebrow">ARCADE SHOOTER</p>
+          <h1 id="screenTitle">Arc Blaster</h1>
+          <p id="screenText" class="screen-text">
+            Move with Arrow Keys or A/D and fire with Space. Clear five stages and defeat the boss.
+          </p>
+          <button id="actionButton" class="action-button">Start Game</button>
+          <p class="screen-hint">Controls: A / D or Arrow Keys to move, Space to shoot</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
